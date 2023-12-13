@@ -5,3 +5,6 @@ Ace-Linters brings advanced language-aware features to the Ace Editor. This proj
 * Language support for JSON, HTML, CSS, JavaScript, TypeScript, and more.
 * Real-time text synchronization and diagnostics.
 * Code formatting and completion tools.
+
+## Table of Contents
+* [Usage Scenarios Overview](https://github.com/mkslanc/ace-linters/wiki/Usage-Scenarios-Overview): use case scenarios in different environments.
