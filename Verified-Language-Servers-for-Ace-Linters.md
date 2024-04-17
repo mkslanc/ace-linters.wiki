@@ -1,0 +1,5 @@
+This page provides a detailed list of the language servers that have been tested and verified to work with Ace Linters. Each language server listed here includes specific installation instructions and settings for optimal integration with the Ace Editor.
+1. Astro language server
+2. Svelte language server
+3. Python Language Server (pylsp)
+4. R Language Server
