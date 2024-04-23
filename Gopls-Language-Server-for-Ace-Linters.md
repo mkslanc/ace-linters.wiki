@@ -34,7 +34,7 @@ import {AceLanguageClient} from "ace-linters/build/ace-language-client";
 
 // Configure the editor with Go mode
 let editor = ace.edit("editor", {
-    mode: "ace/mode/golang,
+    mode: "ace/mode/golang",
     enableBasicAutocompletion: true,
     enableLiveAutocompletion: true
 });
