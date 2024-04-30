@@ -2,5 +2,5 @@ This page provides a detailed list of the language servers that have been tested
 1. Astro language server
 2. Svelte language server
 3. Python Language Server (pylsp)
-4. R Language Server
+4. [R Language Server](https://github.com/mkslanc/ace-linters/wiki/R-Language-Server-for-Ace-Linters)
 5. [Gopls Language server](https://github.com/mkslanc/ace-linters/wiki/Gopls-Language-Server-for-Ace-Linters)
