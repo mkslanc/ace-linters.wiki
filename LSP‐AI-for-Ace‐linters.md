@@ -6,8 +6,8 @@ The LSP-AI language server provides advanced AI-assisted code analysis features 
 #### Installation
 
 1. **Prerequisites:** 
-   Ensure you have Rust installed on your system. You can install Rust using [rustup](https://rustup.rs/). This will include Cargo, the Rust package manager.
-
+   - Ensure you have Rust installed on your system. You can install Rust using [rustup](https://rustup.rs/). This will include Cargo, the Rust package manager.
+   - ace-linters ^1.2.3
 
 2. **Install LSP-AI Language Server:** 
    Use Cargo to install the lsp-ai language server. Depending on your system requirements, you can choose to install it with different features:
