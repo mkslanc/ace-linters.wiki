@@ -136,11 +136,23 @@ provider.setSessionOptions(editor.session, {
 
 **Option 3: Set Session Schema URI**
 
+Configure global schemas that will be used across all sessions.
+
+```javascript
+provider.setGlobalOptions("json", {
+    schemas: [
+        {
+            uri: "https://example.com/path/to/your/schema.json",
+        }
+    ]
+});
+```
+
 Set the schema URI directly for a specific editor session to fetch the schema from the internet:
 
 ```javascript
 provider.setSessionOptions(editor.session, {
-    schemaUri: "https://example.com/path/to/your/schema.json"
+    schemaUri: "https://example.com/path/to/your/schema.json" //this uri should be registered in global options of json service
 });
 ```
 
@@ -176,6 +188,15 @@ Here's how to set up a basic editor instance with the JSON language service in A
 
     // Register the editor with the language provider
     provider.registerEditor(editor);
+    
+    // Register schema uri to use later
+    provider.setGlobalOptions("json", {
+        schemas: [
+            {
+                uri: "https://example.com/path/to/your/schema.json",
+            }
+        ]
+    });
 
     // Optionally, set up schemas
     provider.setSessionOptions(editor.session, {
