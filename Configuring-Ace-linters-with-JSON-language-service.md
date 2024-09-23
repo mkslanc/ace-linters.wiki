@@ -205,6 +205,10 @@ Here's how to set up a basic editor instance with the JSON language service in A
 </script>
 ```
 
+[Dynamic example in sandbox](https://mkslanc.github.io/ace-playground/#validation-against-json-schema)
+ 
+<img src="https://github.com/user-attachments/assets/29ddeb26-c960-42fa-85e2-fec7f2d6ad59" height=400>
+
 #### Troubleshooting
 
 - **Schema Fetching Issues:** Ensure that the schema URL is correct and accessible from your environment. Check for network issues or CORS policies that might prevent fetching schemas from certain domains.
