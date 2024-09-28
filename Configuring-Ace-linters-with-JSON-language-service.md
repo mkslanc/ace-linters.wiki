@@ -43,6 +43,8 @@ Here is how you can set up your `webworker.js`:
 ```javascript
 import {ServiceManager} from "ace-linters/build/service-manager";
 
+let manager = new ServiceManager(self);
+
 // Register the JSON service
 manager.registerService("json", {
     module: () => import("ace-linters/build/json-service"),
