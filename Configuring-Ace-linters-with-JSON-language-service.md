@@ -116,17 +116,21 @@ Include a `$schema` property at the root of your JSON document to automatically 
 **Option 2: Set Global Schemas**
 
 Configure global schemas that will be used across all sessions.
+`schema` must be a JSON string, not a JavaScript object. If you have an in-memory schema object, stringify it.
 
 ```javascript
 provider.setGlobalOptions("json", {
     schemas: [
         {
             uri: "common-form.schema.json",
-            schema: yourJsonSchemaObject // Provide the schema object directly
+            // Pass the schema JSON as a string
+            schema: JSON.stringify(yourJsonSchemaObject)
         }
     ]
 });
 ```
+**Tip:** If your schema already exists as a .json file, load its text (string) rather than parsing it before passing to schema.
+
 
 Then, link a specific editor session to a schema by its URI:
 
